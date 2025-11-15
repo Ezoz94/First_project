@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Сценарий регулировки</title>
+</head>
+
+<body>
+    <h1>Добавить действие</h1>
+    <form method="post">
+        <label>Время: <input type="text" name="time"></label><br>
+        <label>Скважина: <input type="text" name="well"></label><br>
+        <label>Комментарий: <input type="text" name="comment"></label><br>
+        <button type="submit">Добавить</button>
+    </form>
+    {% if result %}
+    <h2>Результат:</h2>
+    <p>{{ result }}</p>
+    {% endif %}
+</body>
+
+</html>
